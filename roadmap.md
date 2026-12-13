@@ -1,0 +1,18 @@
+# Actualización GUAPET
+- [x] Añadir «Encuéntranos» a Nosotros con la dirección proporcionada, Google Maps y «Cómo llegar», conservando el diseño.
+- [x] Corregir los errores previos de la vista y comprobar ubicación en computadora/celular sin solicitudes a Google desde el entorno local; el mapa en vivo requiere revisión en la vista previa.
+- [x] Verificar fuentes reales para los diez temas y preparar referencias APA 7.
+- [x] Incorporar diez artículos completos con imágenes y enlaces al catálogo.
+- [x] Añadir Blog y Referencias al menú, sin alterar las demás páginas.
+- [x] Comprobar navegación, referencias y presentación en computadora y celular.
+- [x] Añadir descripción de producto y dos renders 3D por artículo; preparar dos espacios honestos de video (generación rechazada por créditos insuficientes).
+- [x] Aplicar la nueva paleta bosque, salvia, miel, crema y tierra con un estilo más alegre en toda la tienda.
+- [x] Verificar veinte renders, espacios sin controles falsos, ocho páginas en móvil/escritorio y carrito.
+- [x] Sustituir el verde pálido dominante por bosque y miel con mayor contraste.
+- [x] Aplicar Sweet & Lovely únicamente a la apariencia, conservando estructura, contenido y funciones.
+- [x] Comprobar nueve páginas, navegación y carrito con el nuevo estilo en computadora y celular; nueve pruebas aprobadas.
+- [ ] Publicar los artículos 11–20 con sus fichas y fuentes originales; fichas e imágenes recibidas en «10 articulos.docx», incorporación en curso.
+- [ ] Incorporar y enlazar los diez productos reales sin inventar imágenes, precios ni disponibilidad; fichas e imágenes recibidas; precios y existencias no confirmados.
+- [ ] Integrar el chatbot en todas las páginas; conversaciones separadas guardadas en la cuenta; Cloud conectado, implementación en curso.
+- [ ] Añadir datos de perfil (nombre, foto y preferencias) a las cuentas; elección confirmada por la usuaria.
+- [ ] Verificar artículos, catálogo, chatbot y navegación en móvil/escritorio sin modificar el diseño existente; depende de los datos y elecciones pendientes.
