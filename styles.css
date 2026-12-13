@@ -1,0 +1,118 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Fredoka", "Manrope", sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-sage: var(--sage);
+  --color-sage-foreground: var(--sage-foreground);
+  --color-terracotta: var(--terracotta);
+  --color-beige: var(--beige);
+  --color-ivory: var(--ivory);
+  --color-cocoa: var(--cocoa);
+  --color-forest: var(--forest);
+  --color-honey: var(--honey);
+  --color-pink: var(--pink);
+  --color-lilac: var(--lilac);
+  --color-aqua: var(--aqua);
+  --color-vanilla: var(--vanilla);
+  --color-brand-ink: var(--brand-ink);
+  --color-section-soft: var(--section-soft);
+}
+
+:root {
+  --radius: 1rem;
+  /* Sweet & Lovely: original palette aliases follow semantic roles. */
+  --pink: oklch(0.812229 0.094936 6.111103);
+  --lilac: oklch(0.752607 0.096156 300.092311);
+  --aqua: oklch(0.831486 0.074588 187.251379);
+  --vanilla: oklch(0.914206 0.110883 90.280866);
+  --ivory: oklch(0.979079 0.006920 304.243665);
+  --brand-ink: oklch(0.362949 0.041801 308.130041);
+  --forest: var(--brand-ink);
+  --sage: var(--aqua);
+  --honey: var(--vanilla);
+  --cocoa: var(--brand-ink);
+  --beige: color-mix(in oklch, var(--pink) 20%, var(--ivory));
+  --terracotta: var(--brand-ink);
+  --sage-foreground: var(--brand-ink);
+  --section-soft: color-mix(in oklch, var(--lilac) 18%, var(--ivory));
+
+  --background: var(--ivory);
+  --foreground: var(--brand-ink);
+  --card: var(--ivory);
+  --card-foreground: var(--cocoa);
+  --popover: var(--ivory);
+  --popover-foreground: var(--cocoa);
+  --primary: var(--pink);
+  --primary-foreground: var(--brand-ink);
+  --secondary: var(--lilac);
+  --secondary-foreground: var(--brand-ink);
+  --muted: color-mix(in oklch, var(--aqua) 15%, var(--ivory));
+  --muted-foreground: oklch(0.540155 0.031491 308.917303);
+  --accent: var(--vanilla);
+  --accent-foreground: var(--brand-ink);
+  --destructive: oklch(0.55 0.15 30);
+  --destructive-foreground: var(--ivory);
+  --border: color-mix(in oklch, var(--lilac) 38%, var(--ivory));
+  --input: var(--border);
+  --ring: var(--brand-ink);
+  --shadow-soft: 0 4px 16px -8px color-mix(in oklch, var(--brand-ink) 12%, transparent), 0 12px 32px -16px color-mix(in oklch, var(--lilac) 28%, transparent);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; letter-spacing: 0; }
+  h1 { color: var(--forest); }
+  input, textarea, select { background-color: var(--ivory); }
+}
+
+@utility shadow-soft { box-shadow: var(--shadow-soft); }
+@utility eyebrow {
+  font-size: 0.75rem; letter-spacing: 0; text-transform: uppercase;
+  color: var(--forest); font-weight: 800;
+}
+@utility container-site { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1.25rem; }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@utility animate-fade-up { animation: fade-up 0.8s cubic-bezier(.2,.7,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
